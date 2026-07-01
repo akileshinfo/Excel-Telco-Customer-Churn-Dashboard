@@ -79,9 +79,7 @@ Users can interact with the dashboard using slicers to explore customer churn tr
 
 ## 📷 Dashboard Preview
 
-> Add your dashboard screenshot below.
-
-![Dashboard](screenshots/dashboard.png)
+<img width="1107" height="702" alt="image" src="https://github.com/user-attachments/assets/bdd8c1f0-8935-4a1f-852a-8ae7bbb4ee78" />
 
 ---
 
